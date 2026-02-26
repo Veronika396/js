@@ -1,3 +1,4 @@
+//           тема 1
 // console.log("успішно"); 
 // console.info("інформація");
 // console.error("помилка");
@@ -22,6 +23,8 @@
 
 // alert("Тобі точно є : " + (year - yearHe)+ "років " + (mouth-mouthHe) + "місяців " + (day-dayHe) + "дні");
 
+
+//           тема 2
 // var numb = 5;   // number
 // var numb2 = "48754398493"; // string
 
@@ -58,6 +61,8 @@
 
 // var gg = Math.PI()
 
+
+//.          тема 3
 // let age = prompt("введи свій вік");
 
 // if(age == 16 || age <= 20 ){ // || - or
@@ -143,6 +148,7 @@
 
 // alert(sula);
 
+//.          тема 4
 // var n1 = Number(prompt("Введи число від 1 до 12 щоб дізнатися місяць?"));
 
 // switch(n1){
@@ -234,10 +240,10 @@
 //             alert("error!");
 //             bob = false
 //     }
-
-
 // }
 
+
+//.          тема 5
 // for(старт, кінець, крок)
 // i++ === +1
 
@@ -266,8 +272,10 @@
 //         console.log(i);
 //     }
 // }
-// // Масиви
 
+
+//.          тема 6
+// // Масиви
 // var mass = [1, 4, 55, 34, 2, 6];
 // //            0         1    
 // var bob = ["banana", "apple"];
@@ -276,14 +284,11 @@
 
 // console.log(mass[3]); //виведення елементу масиву
 
-
 // console.log(clients.length); // довжина масиву
-
 
 // for(let i=0; i <= clients.length; i++){ // виведення всіх елементів масиву
 //     console.log(clients[i]);
 // }
-
 
 // let i = 0;
 // while(i <= clients.length){  // виведення всіх елементів масиву
@@ -291,12 +296,12 @@
 //     console.log(clients[i]);
 // }
 
-
 // //.  і - елемент масиву.    clients - масив
 // for(let i of clients){
 //     console.log(i);
 // }
 
+//.          тема 7
 // var clients = ['Oddi', 'Lukas', 'Will', 'Hoper'];
 // console.log(clients[1]);
 // console.log(clients[3]);
@@ -335,6 +340,8 @@
 // clients.slice(0, 2); // створення нового масиву з частини існуючого (0 - початковий індекс, 2 - кінцевий індекс)
 // console.log(clients);
 
+
+//.          тема 8
 // let arr1 = [1, 2, 3];
 // let arr2 = [9, 9, 6];
 
@@ -344,6 +351,8 @@
 // let arr3 = arr1.concat(arr2);
 // console.log(arr3); // об'єднання двох масивів
 
+
+//.          тема 9
 // // масив      0         1        2          3        4        5       6          7             8
 // var bob = ["Ronaldo", "Messi", "Neymar", "Mbappe", "Salah", "Kane", "Modric", "De Bruyne", "Lewandowski", "Haaland", "Benzema", "Sterling", "Son", "Vardy", "Coutinho", "Griezmann", "Dybala", "Insigne", "Zlatan", "Rashford", "Sancho"];
 // console.log(bob); // виведення всього масиву
@@ -358,6 +367,7 @@
 // console.log(bob1.length); // довжина масиву з числами
 
 
+//.          тема 10
 // //.    початок,   кінець,     крок i++ +1
 // for(let i = 0; i < bob.length; i++){ // виведення всіх елементів масиву
 //     console.log("Сьогодні грає: " + bob[i]);
@@ -444,6 +454,7 @@
 // const bob2 = () => console.log("hello bob2"); // стрілочна функція
 
 
+//.          тема 11
 
 // function suma(a, b) { // звичайна функція
 //     return a + b;
@@ -496,7 +507,7 @@
 //     console.log(suma(5, 10));
 // }
 
-
+//.          тема 12
 // for (let i = 0; i < 5; i++) {
 //     perevirka(i - 2);
 // }
@@ -562,7 +573,7 @@
 // };
 
 
-
+//.          тема 13
 
 // var probig = 120000;
 
@@ -612,7 +623,7 @@
 
 
 
-
+//.          тема 14
 
 // const cocacola = {
 //     name: "CocaCola",
@@ -634,7 +645,7 @@
 
 
 
-
+//.          тема 15
 // const product = {
 //     name: "Coca-Cola",
 //     pricedollar: 40,
@@ -687,7 +698,7 @@
 // console.log(stock); // 7+
 
 
-
+//.          тема 16
 
 // 1) Копія масиву
 // Створи копію через spread і додай 4 у копію.
@@ -754,39 +765,466 @@
 
 
 
+//.          тема 17
+// Деструктуризація об'єкта
+// const user = {
+//   name: 'Ronaldo',
+//   age: 20,
+//   hobby: 'html',
+//   premium: true,
+// };
+
+// const name1 = user.name;
+// const age2 = user.age;          //  =>    const { name, age, hobby, premium } = user; - деструктуризація об'єкта
+// const hobby3 = user.hobby;
+// const premium4 = user.premium;
+
+
+// const {name, age, hobby, premium, mood} = user; // undefined - якщо такого ключа немає в об'єкті, то буде undefined
+
+// const { name: userName, age: userAge, hobby: userHobby, premium: userPremium} = user;  // деструктуризація об'єкта з новими іменами змінних
+
+// const {name3, ...rest} = user; // оператор rest - збирає всі інші ключі в об'єкт rest
+
+
+// // Деструктуризація масиву
+// const mass = [1, 2, 3, 4, 5];
+
+// const aa = mass[0];
+// const bb = mass[1];
+// const cc = mass[2];          // => const [a, b, c, d, e] = mass; - деструктуризація масиву
+// const dd = mass[3];
+// const ee = mass[4];
+
+// const [an, bn, cn, dn, en, r = 6] = mass; // деструктуризація масиву
+
+// const [a: a1, b: b1, c: c1, d: d1, e: e1] = mass; // деструктуризація масиву з новими іменами змінних
+
+// const [a3, b4, ...rest2] = mass; // оператор rest - збирає всі інші елементи в масив rest
+
+
+
+
+//.          тема 18
+// const numbers = [1, 2, 3, 4, 5];
+// let arr = [];
+
+// for (i = 0; i < numbers.length; i++) {
+//   console.log(numbers[i]);
+//   console.log(numbers[i] * 2);
+//   arr.push(numbers[i] * 2);
+// }
+
+// console.log(arr);
+
+// // ------------------
+
+// const numbers2 = [1, 2, 3, 4, 5];
+// const resultat2 = numbers2.map(bob => bob * 2);
+// console.log(resultat2);
+
+
+
+//.          тема 19
+
+// const nums = [1, 2, 3, 4,];
+
+// const evennums = [];
+
+// for (let i = 0; i < nums.length; i++) {
+//   if (nums[i] % 2 === 0) {
+//     evennums.push(nums[i]);
+//   }
+// }
+// console.log(evennums);
+
+// // --------------------
+
+// const nums2 = [1, 2, 3, 4,];
+// const evennums2 = nums2.filter(num => num % 2 === 0);
+// console.log(evennums2);
+
+
+
+// знайти першого користувача, якому більше 25 років
+
+// записати його у змінну user
+
+
+// const users = [
+//   { name: "A", age: 20 },
+//   { name: "B", age: 30 }
+// ];
+
+// let user = null;
+
+// for (let i = 0; i < users.length; i++) {
+//   if (users[i].age > 25) {
+//     user = users[i];
+//     break;
+//   }
+// }
+// console.log(user);
+
+// // ---------------------
+
+// const users2 = [
+//   { name: "A", age: 20 },
+//   { name: "B", age: 30 }
+// ];
+
+// const user2 = users2.find(user => user.age > 25);
+// console.log(user2);
+
+
+
+
+
+
+//.          тема 20
+
+// const nums = [1, 2, 3, 4];
+
+// for (i = 0; i < nums.length; i++) {
+//   console.log(nums[i]);
+// }
+
+
+// nums.forEach(num => console.log(num)); // forEach - метод масиву, який виконує функцію для кожного елемента масиву
+
+
+// // const nums2 = [3, 7, 12, 5, 15, 67, 18];
+
+// // let bob = false;
+
+// // for (i = 0; i < nums2.length; i++) {
+// //   if (nums2[i] > 10) {
+// //     bob = true;
+// //     break;
+// //   }
+// // }
+
+// // const bob2 = nums2.some(num => num > 10); // some - метод масиву, який перевіряє, чи хоча б один елемент масиву задовольняє умову
+
+
+// // const nums3 = [1, 2, 3, 4];
+
+// // var answer = true;
+// // for (i = 0; i < nums3.length; i++) {
+// //   if (nums3[i] < 0) {
+// //     answer = false;
+// //   }
+// // }
+
+// // const bob3 = nums3.every(num => num >= 0); // every - метод масиву, який перевіряє, чи всі елементи масиву задовольняють умову
+
+
+
+
+
+
+
+
+
+//.          тема 21
+// // var total = 0;
+
+// // function add(num) {
+// //   total += Number(num);  // не чиста функція, тому що вона змінює зовнішню змінну total
+// // }
+
+// // //-------------------
+
+// // function add(a, b) {
+// //   return a + b;       // чиста функція, тому що вона не змінює зовнішні змінні, а повертає нове значення
+// // }
+
+
+
+
+
+// // Завдання:
+// // Дано масив чисел:
+// // const numbers = [1, 2, 3, 4, 5];
+// // Потрібно:
+// // Пройтися по кожному елементу  масиву. for
+// // Помножити кожне число на 2.                     => map
+// // Записати результат у новий масив.
+// // Вивести новий масив у консоль.
+
+
+
+
+// const numbers = [1, 2, 3, 4, 5];
+// const bob = [];
+
+// for (let i = 0; i < numbers.length; i++) {
+//   bob.push(numbers[i] * 2);
+// }
+// console.log(bob); //[2, 4, 6, 8, 10];
+
+// //------------------
+
+// const bob2 = numbers.map(num => num * 2); // map - метод масиву, який створює новий масив з результатами виклику функції для кожного елемента масиву
+// console.log(bob2); //[2, 4, 6, 8, 10];
+
+
+
+
+// const nums = [1, 2, 3, 4];
+// const evenNumbers = [];
+
+// for (const num of nums) {
+//     if (num % 2 === 0) {
+//         evenNumbers.push(num);
+//     }
+// }
+// console.log(evenNumbers); //[2, 4]
+
+// // ------------------
+// const evenNumbers2 = nums.filter(num => num % 2 === 0); // filter - метод масиву, який створює новий масив з усіма елементами, які проходять перевірку, що реалізована у наданій функції
+// console.log(evenNumbers2); //[2, 4]
+
+
+
+
+// const users = [{ name: "A", age: 20 }, { name: "B", age: 30 } , { name: "C", age: 40 }];
+
+// for (let i =0; i < users.length; i++){
+//     if(users[i].age > 25){
+//       console.log(users[i]);
+//       break;
+//     }
+// }
+
+// // ---------------------
+
+// const user = users.find(user => user.age > 25); // find - метод масиву, який повертає перший елемент масиву, який задовольняє умову, що реалізована у наданій функції
+// console.log(user); // { name: "B", age: 30 } - перший користувач, якому більше 25 років
+
+// const user1 = users.some(user => user.age > 25); // some - метод масиву, який перевіряє, чи хоча б один елемент масиву задовольняє умову, що реалізована у наданій функції
+// console.log(user1); // true - тому що є користувач, якому більше 25 років
+
+// const user2 = users.every(user => user.age > 25); // every - метод масиву, який перевіряє, чи всі елементи масиву задовольняють умову, що реалізована у наданій функції
+// console.log(user2); // false - тому що не всі користувачі мають більше 25 років
+
+//.          тема 22
 
 // Деструктуризація об'єкта
-const user = {
-  name: 'Ronaldo',
-  age: 20,
-  hobby: 'html',
-  premium: true,
-};
+// const user = {
+//   name: 'Ronaldo',
+//   age: 20,
+//   hobby: 'html',
+//   premium: true,
+// };
 
-const name1 = user.name;
-const age2 = user.age;          //  =>    const { name, age, hobby, premium } = user; - деструктуризація об'єкта
-const hobby3 = user.hobby;
-const premium4 = user.premium;
-
-
-const {name, age, hobby, premium, mood} = user; // undefined - якщо такого ключа немає в об'єкті, то буде undefined
-
-const { name: userName, age: userAge, hobby: userHobby, premium: userPremium} = user;  // деструктуризація об'єкта з новими іменами змінних
-
-const {name3, ...rest} = user; // оператор rest - збирає всі інші ключі в об'єкт rest
+// const name1 = user.name;
+// const age2 = user.age;          //  =>    const { name, age, hobby, premium } = user; - деструктуризація об'єкта
+// const hobby3 = user.hobby;
+// const premium4 = user.premium;
 
 
-// Деструктуризація масиву
-const mass = [1, 2, 3, 4, 5];
+// const {name, age, hobby, premium, mood} = user; // undefined - якщо такого ключа немає в об'єкті, то буде undefined
 
-const aa = mass[0];
-const bb = mass[1];
-const cc = mass[2];          // => const [a, b, c, d, e] = mass; - деструктуризація масиву
-const dd = mass[3];
-const ee = mass[4];
+// const { name: userName, age: userAge, hobby: userHobby, premium: userPremium} = user;  // деструктуризація об'єкта з новими іменами змінних
 
-const [an, bn, cn, dn, en, r = 6] = mass; // деструктуризація масиву
+// const {name3, ...rest} = user; // оператор rest - збирає всі інші ключі в об'єкт rest
 
-const [a: a1, b: b1, c: c1, d: d1, e: e1] = mass; // деструктуризація масиву з новими іменами змінних
 
-const [a3, b4, ...rest2] = mass; // оператор rest - збирає всі інші елементи в масив rest
+// Деструктуризація об'єкта
+// const user = {
+//   name: 'Ronaldo',
+//   age: 20,
+//   hobby: 'html',
+//   premium: true,
+// };
+
+// const name1 = user.name;
+// const age2 = user.age;          //  =>    const { name, age, hobby, premium } = user; - деструктуризація об'єкта
+// const hobby3 = user.hobby;
+// const premium4 = user.premium;
+
+
+// const {name, age, hobby, premium, mood} = user; // undefined - якщо такого ключа немає в об'єкті, то буде undefined
+
+// const { name: userName, age: userAge, hobby: userHobby, premium: userPremium} = user;  // деструктуризація об'єкта з новими іменами змінних
+
+// const {name3, ...rest} = user; // оператор rest - збирає всі інші ключі в об'єкт rest
+
+
+// // Деструктуризація масиву
+// const mass = [1, 2, 3, 4, 5];
+
+// const aa = mass[0];
+// const bb = mass[1];
+// const cc = mass[2];          // => const [a, b, c, d, e] = mass; - деструктуризація масиву
+// const dd = mass[3];
+// const ee = mass[4];
+
+// const [an, bn, cn, dn, en, r = 6] = mass; // деструктуризація масиву
+
+// const [a: a1, b: b1, c: c1, d: d1, e: e1] = mass; // деструктуризація масиву з новими іменами змінних
+
+// const [a3, b4, ...rest2] = mass; // оператор rest - збирає всі інші елементи в масив rest
+
+
+// const products = [
+//     { name: "Радар", price: 1300, quantity: 4 },
+//     { name: "Сканер", price: 2700, quantity: 3 },
+//     { name: "Дроїд", price: 400, quantity: 7 },
+//     { name: "Захоплення", price: 1200, quantity: 2 },
+// ];
+
+
+// const getAllPropValues = function (arr, prop) {
+//     const result = [];
+//     for (let i = 0; i <= arr.length; i++) {
+//         if (prop == arr[i]) {
+//             result.push(arr[i].name);
+//         }
+//     }
+// }
+
+// getAllPropValues(products, 'name');
+
+
+
+
+
+// const numbers = [1, 2, 3, 4];
+// let bob = 0
+// for (let i = 0; i < 4; i++) {
+//   bob += numbers[i];
+// }
+// console.log(bob); // 10
+
+// // ------------------
+
+// const bob2 = numbers.reduce((sum, num) => sum + num, 0); // reduce - метод масиву, який виконує функцію для кожного елемента масиву (зліва направо), зберігаючи при цьому проміжний результат, який передається як аргумент наступного виклику функції
+// console.log(bob2); // 10
+
+
+
+// const arr = [10, 20, 30, 40];
+// let bib = 0;
+// for (let i = 0; i < arr.length; i++) {
+//   bib++;
+// }
+// console.log(bib); // 4
+
+// // ------------------
+
+// const bib2 = arr.reduce(bib3 => bib3+1, 0); // reduce - метод масиву, який виконує функцію для кожного елемента масиву (зліва направо), зберігаючи при цьому проміжний результат, який передається як аргумент наступного виклику функції
+// console.log(bib2); // 4
+
+
+
+// const numbers = [5, 10, 15];
+// let dota2 = 0;
+// for(let i=0; i<numbers.length; i++){
+// if(numbers[i]>7){
+// dota2+=numbers[i];
+// }
+// }
+// console.log(dota2);
+
+
+// const chicenhub = numbers.reduce((num, viktorhub)=>{
+//     if(num>7){
+//         return viktorhub+num;
+//     }
+//     return viktorhub;
+// },0 
+// )
+// console.log(chicenhub);
+
+
+
+
+
+
+
+
+// //           0  1. 2  3. 4
+// const mass = [5, 2, 6, 1, 4];
+
+// // [1, 2, 4, 5, 6]
+
+// for (let i = 0; i < mass.length; i++) {
+//     for (let j = 0; j < mass.length - 1; j++) {
+//         if (mass[j] > mass[j + 1]) {
+//             // bob = 5
+//             let bob = mass[j];
+//             mass[j] = mass[j + 1];
+//             mass[j + 1] = bob;
+//         }
+//     }
+// }
+// console.log(mass);
+
+
+
+// const mass2 = ['a', 'n', 't', 'm', 'e', 'w'];
+
+// mass2.sort();
+
+// const mass3 = ["apple", "bob", "nin"];
+
+// mass3.sort();
+
+
+
+// const mass4 = [1, 6, 7, 3, 5, 9];
+
+// mass4.sort((a , b) => a - b);  // 1, 3, 5, 6, 7, 9
+8
+// mass4.sort((a , b) => b - a);  // 9, 7, 6, 5, 3, 1
+
+
+// const bob = [
+//     { name: "cocacola", price: 800 },
+//     { name: "Pepsi", price: 900 },
+//     { name: "fanta", price: 1200 }
+// ];
+
+// bob.sort((a , b) => a.price - b.price);
+// bob.sort((a , b) => b.price - a.price);
+
+// bob.sort((a , b) => a.name.localeCompare(b.name));
+
+
+
+// const numbers1 = [3, 5, 1, 8];
+
+// for (let i = 0; i < numbers1.length; i++) {
+//   for (let j = 0; j < numbers1.length - 1; j++) {
+//     if (numbers1[j] > numbers1[j + 1]) {
+//       let temp = numbers1[j];
+//       numbers1[j] = numbers1[j + 1];
+//       numbers1[j + 1] = temp;
+//     }
+//   }
+// }
+// console.log(numbers1); // 1 3 5 8
+
+
+
+// numbers1.sort((a, b) => a - b); // 1 3 5 8 sort - метод масиву, який сортує елементи масиву за допомогою функції порівняння, яка визначає порядок сортування. Якщо функція порівняння повертає від'ємне число, то перший аргумент буде розміщений перед другим. Якщо функція порівняння повертає додатне число, то другий аргумент буде розміщений перед першим. Якщо функція порівняння повертає 0, то порядок не змінюється.
+
+// //------------------
+
+// const numbers2 = [8, 5, 3, 1];
+
+// for (let i = 0; i < numbers2.length; i++) {
+//   for (let j = 0; j < numbers2.length - 1; j++) {
+//     if (numbers2[j] < numbers2[j + 1]) {
+//       let temp = numbers2[j];
+//       numbers2[j] = numbers2[j + 1];
+//       numbers2[j + 1] = temp;
+//     }
+//   }
+// }
+
+// console.log(numbers2); // 8 5 3 1
+
+// numbers2.sort((a, b) => b - a); // 8 5 3 1 sort - метод масиву, який сортує елементи масиву за допомогою функції порівняння, яка визначає порядок сортування. Якщо функція порівняння повертає від'ємне число, то перший аргумент буде розміщений перед другим. Якщо функція порівняння повертає додатне число, то другий аргумент буде розміщений перед першим. Якщо функція порівняння повертає 0, то порядок не змінюється.
